@@ -35,3 +35,57 @@ Para executar este projeto, você precisará ter o [.NET SDK](https://dotnet.mic
   ```bash
   dotnet run
   ```
+
+  ## Exemplos de Uso
+
+  ### Exemplo 1: Aumento de Salário com Sucesso
+
+  ```bash
+  How many employees will be registered? 3
+
+  Emplyoee #1:
+  Id: 333
+  Name: Maria Brown
+  Salary: 4000.00
+
+  Emplyoee #2:
+  Id: 536
+  Name: Alex Grey
+  Salary: 3000.00
+
+  Emplyoee #3:
+  Id: 772
+  Name: Bob Green
+  Salary: 5000.00
+
+  Enter the employee id that will have salary increase : 536
+  Enter the percentage: 10.0
+
+  Updated list of employees:
+  333, Maria Brown, 4000.00
+  536, Alex Grey, 3300.00
+  772, Bob Green, 5000.00
+  ```
+
+  ### Exemplo 2: ID Inexistente
+
+  ```bash
+  How many employees will be registered? 2
+
+  Emplyoee #1:
+  Id: 333
+  Name: Maria Brown
+  Salary: 4000.00
+
+  Emplyoee #2:
+  Id: 536
+  Name: Alex Grey
+  Salary: 3000.00
+
+  Enter the employee id that will have salary increase: 776
+  This id does not exist!
+
+  Updated list of employees:
+  333, Maria Brown, 4000.00
+  536, Alex Grey, 3000.00
+  ```
